@@ -28,11 +28,18 @@
 
 ## Current Public Projects
 
+[Personal website and project gallery](https://rupayon123.github.io/project-dex/projects.html)
+
 | Project | What It Shows |
 | --- | --- |
 | [GTA Free STEM - iOS](https://github.com/rupayon123/gta-free-stem-ios) | Native iOS app built with Swift and SwiftUI for discovering free STEM opportunities, with local saves and offline access. **Closed public beta testing.** |
 | [GTA Free STEM - Android](https://github.com/rupayon123/gta-free-stem-android) | Native Android app built with Kotlin and Jetpack Compose for discovering free STEM opportunities, with local saves and offline access. **Closed public beta testing.** |
 | [GTA Free STEM - Web](https://github.com/rupayon123/gta-free-stem-opportunities) | Website built with Next.js, React, and TypeScript, with filtered search and map/list browsing for free STEM opportunities. **Closed public beta testing.** |
+| [Local GTA & Ontario Event Hunter](https://local-gta-event-scraper.pages.dev/) · [Source](https://github.com/rupayon123/local-gta-event-scraper) | Find festivals, markets, expos and outreach opportunities across Ontario with regional filters, a calendar and organizer details. |
+
+| GTA Free STEM | Local GTA & Ontario Event Hunter |
+| --- | --- |
+| [![GTA Free STEM web browse screen showing opportunity search, filters and listing cards](https://raw.githubusercontent.com/rupayon123/gta-free-stem-opportunities/main/docs/showcase/2026-12-23-web/desktop.jpg)](https://gta-free-stem.pages.dev/) | [![Event Hunter results showing source-linked attendance and participation details](https://raw.githubusercontent.com/rupayon123/local-gta-event-scraper/main/docs/screenshots/event-attendance-desktop.png)](https://local-gta-event-scraper.pages.dev/explore) |
 
 ## Feedback Wanted
 
